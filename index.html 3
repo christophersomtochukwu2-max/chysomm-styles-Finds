@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF‑8">
+  <meta name="viewport" content="width=device‑width, initial‑scale=1.0">
+  <title>Chysomm Style Finds</title>
+  <meta name="description" content="Chysomm Style Finds – girly, aesthetic & trendy fashion, accessories and lifestyle essentials.">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box‑sizing: border‑box; margin: 0; padding: 0; }
+    body { font‑family: 'Quicksand', sans‑serif; background: #fff0f5; color: #333; }
+
+    /* Header */
+    header {
+      background: linear‑gradient(135deg, #ffb6c1, #ff69b4);
+      color: #fff; text‑align: center; padding: 4rem 1rem;
+    }
+    header h1 { font‑size: 2.9rem; font‑weight: 700; }
+    header p { margin: 0.5rem 0 1.2rem 0; font‑size: 1.2rem; }
+    .btn {
+      display: inline‑block;
+      margin: 0.5rem;
+      padding: 0.9rem 2rem;
+      background: #fff; color: #ff69b4;
+      border‑radius: 30px; text‑decoration: none;
+      font‑weight: 600; transition: 0.3s;
+    }
+    .btn:hover { background: #ffe6f0; }
+
+    /* Sections */
+    section { max‑width: 1100px; margin: auto; padding: 3rem 1rem; }
+
+    /* About */
+    .about { text‑align: center; }
+    .about h2 { font‑size: 2rem; color: #ff69b4; margin‑bottom: 1rem; }
+    .about p { font‑size: 1.1rem; color: #555; }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid‑template‑columns: repeat(auto‑fit, minmax(250px, 1fr));
+      gap: 1.7rem; margin‑top: 2rem;
+    }
+    .card {
+      background: #fff; border‑radius: 20px;
+      overflow: hidden; box‑shadow: 0 10px 25px rgba(0,0,0,0.12);
+      text‑align: center; transition: 0.3s;
+    }
+    .card:hover { transform: translateY(-8px); box‑shadow: 0 15px 30px rgba(0,0,0,0.18); }
+    .card img { width: 100%; height: 230px; object‑fit: cover; }
+    .card h3 { margin: 1rem 0 0.5rem; color: #ff69b4; font‑size: 1.35rem; }
+    .card p { padding: 0 1rem 1rem; color: #555; font‑size: 1rem; }
+
+    /* CTA */
+    .cta {
+      text‑align: center; margin‑top: 4rem;
+      padding: 3rem 1rem; background: #fff0f5; border‑radius: 25px;
+    }
+    .cta h2 { font‑size: 2rem; color: #ff1493; margin‑bottom: 1rem; }
+    .cta p { color: #555; font‑size: 1.1rem; margin‑bottom: 1.5rem; }
+
+    /* Footer */
+    footer { text‑align: center; padding: 2rem 1rem; font‑size: 0.9rem; color: #777; margin‑top: 3rem; }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Chysomm Style Finds</h1>
+    <p>Aesthetic & trendy girly fashion and essential product inspirations</p>
+    <a href="https://www.pinterest.com/" class="btn">Follow Pinterest</a>
+    <a href="https://wa.me/234XXXXXXXXXX" class="btn">Shop on WhatsApp</a>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>About Chysomm</h2>
+    <p>Chysomm Style Finds curates girly, aesthetic, and trendy fashion, accessories, and lifestyle essentials that are Pinterest‑worthy and perfect for your look.</p>
+  </section>
+
+  <!-- TRENDY GIRL & PRODUCTS SECTION -->
+  <section class="grid">
+
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2017/08/07/22/23/handbags-2618026_1280.jpg" alt="Aesthetic Handbags">
+      <h3>👜 Aesthetic Bags</h3>
+      <p>Cute & trendy bags to style with your outfits.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2018/03/11/13/16/fashion-3213657_1280.jpg" alt="Fashion Outfit">
+      <h3>👗 Trendy Outfits</h3>
+      <p>From casual to chic — outfits you can rock anywhere.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2016/02/19/11/53/fashion-1209860_1280.jpg" alt="Stylish Shoes">
+      <h3>👠 Stylish Shoes</h3>
+      <p>Comfortable and chic shoes for all days.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg" alt="Aesthetic Girl Fashion">
+      <h3>💖 Aesthetic Girl Looks</h3>
+      <p>Lookbooks & fashion ideas to inspire your style.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg" alt="Beauty Essentials">
+      <h3>💄 Beauty Essentials</h3>
+      <p>Lipsticks, skincare & makeup products you’ll love.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/736716/pexels-photo-736716.jpeg" alt="Aesthetic Lifestyle">
+      <h3>✨ Aesthetic Lifestyle</h3>
+      <p>Stationery, décor & everyday cute essentials.</p>
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>Follow & Shop with Chysomm</h2>
+    <p>Discover new aesthetic trends, fashion finds, and must‑have products daily!</p>
+    <a href="https://www.pinterest.com/" class="btn">Follow Pinterest</a>
+    <a href="https://wa.me/234XXXXXXXXXX" class="btn">Shop on WhatsApp</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Chysomm Style Finds. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
